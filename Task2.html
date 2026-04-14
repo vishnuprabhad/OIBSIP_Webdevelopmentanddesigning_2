@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vishnuprabha Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  transition: 0.3s;
+}
+
+body {
+  background: #eef2f7;
+}
+
+/* DARK MODE */
+.dark {
+  background: #0f172a;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #16b67f, #0f172a);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.toggle-btn {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.header img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-top: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* CONTAINER */
+.container {
+  width: 85%;
+  margin: 30px auto;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.dark .card {
+  background: #1e293b;
+}
+
+/* TITLE */
+.title {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #16b67f;
+  border-left: 4px solid #16b67f;
+  padding-left: 8px;
+}
+
+/* SKILL BARS */
+.skill-bar {
+  margin: 10px 0;
+}
+
+.skill-bar div {
+  height: 8px;
+  background: #ddd;
+  border-radius: 10px;
+}
+
+.skill-bar span {
+  display: block;
+  height: 8px;
+  background: #16b67f;
+  border-radius: 10px;
+}
+
+/* PROJECT */
+.project {
+  background: #f5f5f5;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+
+.project:hover {
+  background: #16b67f;
+  color: white;
+}
+
+/* SEARCH */
+#search {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* SOCIAL */
+.social a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: #16b67f;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <button class="toggle-btn" onclick="toggleDark()">🌙</button>
+  <h1>Vishnuprabha D</h1>
+  <p>Student | Web Developer</p>
+  <img src="project.jpg.jpeg" alt="Vishnuprabha">
+</div>
+
+<div class="container">
+
+<!-- ABOUT -->
+<div class="card">
+  <div class="title">About Me</div>
+  <p>
+    Enthusiastic engineering student passionate about building real-world applications,
+    solving problems, and continuously learning modern technologies.
+  </p>
+</div>
+
+<!-- PERSONAL INFO -->
+<div class="card">
+  <div class="title">Personal Info</div>
+  <p><b>Phone:</b> 9048303097</p>
+  <p><b>Email:</b> vishnuprabha2232@gmail.com</p>
+  <p><b>Location:</b> Palakkad, Kerala</p>
+</div>
+
+<!-- EDUCATION -->
+<div class="card">
+  <div class="title">Education</div>
+  <p>🎓 SSLC – 92% (2022)</p>
+  <p>🎓 HSC – 89% (2024)</p>
+  <p>🎓 B.Tech IT – CGPA 9.2</p>
+</div>
+
+<!-- SKILLS -->
+<div class="card">
+  <div class="title">Skills</div>
+
+  <p>HTML</p>
+  <div class="skill-bar"><div><span style="width:90%"></span></div></div>
+
+  <p>CSS</p>
+  <div class="skill-bar"><div><span style="width:85%"></span></div></div>
+
+  <p>JavaScript</p>
+  <div class="skill-bar"><div><span style="width:70%"></span></div></div>
+
+</div>
+
+<!-- PROJECTS -->
+<div class="card">
+  <div class="title">Projects</div>
+
+  <input type="text" id="search" placeholder="Search project..." onkeyup="searchProject()">
+
+  <div class="project">
+    <b>Career Guidance Website</b><br>
+    A web-based platform that helps students choose suitable career paths based on their
+    interests, skills, and academic performance.
+  </div>
+
+  <div class="project">
+    <b>Phone Book Application</b><br>
+    A simple web application to store, manage, and search contacts efficiently.
+  </div>
+
+  <div class="project">
+    <b>Door Unlocking System</b><br>
+    A secure keypad-based system that allows only authorized access using password verification.
+  </div>
+
+  <div class="project">
+    <b>ShareBite</b><br>
+    A platform to share excess food with people in need and reduce food waste.
+  </div>
+
+</div>
+
+<!-- COURSES -->
+<div class="card">
+  <div class="title">Courses</div>
+  <p>HTML, CSS, JavaScript – IBM</p>
+  <p>Entrepreneurship – IIT Bombay</p>
+  <p>PHP – Simplilearn</p>
+</div>
+
+<!-- SOCIAL -->
+<div class="card social">
+  <div class="title">Connect</div>
+  <a href="https://www.linkedin.com/in/vishnuprabha-d-a93a25327?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+  <a href="https://github.com/vishnuprabhad" target="_blank">GitHub</a>
+</div>
+
+</div>
+
+<script>
+function toggleDark() {
+  document.body.classList.toggle("dark");
+}
+
+function searchProject() {
+  let input = document.getElementById("search").value.toLowerCase();
+  let projects = document.querySelectorAll(".project");
+
+  projects.forEach(p => {
+    p.style.display = p.textContent.toLowerCase().includes(input)
+      ? "block"
+      : "none";
+  });
+}
+</script>
+
+</body>
+</html>
